@@ -23,4 +23,4 @@ Voir [Application PC](https://github.com/DaemonToolz/locuste.dashboard.ui/wiki)
 
 ***
 
-## Captures d'écran
+## Captures d'écran (early version)
